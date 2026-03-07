@@ -2,9 +2,9 @@
 
 ## Contexte du projet
 
-Ce projet a été réalisé dans le cadre du **Projet de Fin d'Année (PFA)** de la **2ème année** à l'**ISTA NTIC Oujda** durant l'année universitaire **2023-2024**.
+Ce projet a été réalisé dans le cadre du **Projet de Fin d'Année (PFA)** de la **2ème année** à l'**ISTA CFMNTIOE** (Complexe de Formation dans Les Métiers des Nouvelles Technologies de l'Information, de l'Offshoring et de l'Électronique) **d'Oujda**, durant l'année universitaire **2023-2024**.
 
-Le stage s'est déroulé à la **Faculté des Sciences de l'Université Mohammed Premier d'Oujda**, où nous avons été chargés de concevoir et développer une application web de gestion des utilisateurs adaptée au contexte universitaire.
+Le PFA incluait un **stage externe** qui s'est déroulé à la **Faculté des Sciences de l'Université Mohammed Premier d'Oujda**, sous la supervision d'un encadrant sur place. Nous avons été chargés de concevoir et développer une application web de gestion des utilisateurs adaptée au contexte universitaire.
 
 ### Equipe de développement
 
@@ -13,7 +13,7 @@ Le stage s'est déroulé à la **Faculté des Sciences de l'Université Mohammed
 
 ### Encadrement
 
-Stage effectué sous la supervision du corps enseignant de la Faculté des Sciences, Université Mohammed Premier, Oujda.
+Stage externe effectué à la Faculté des Sciences, Université Mohammed Premier, Oujda, avec un encadrant de la faculté.
 
 ---
 
@@ -249,4 +249,5 @@ Ce projet est un projet académique réalisé dans le cadre du PFA à l'ISTA NTI
 
 ---
 
-*Projet de Fin d'Année — ISTA NTIC Oujda — 2023/2024*
+*Projet de Fin d'Année — ISTA CFMNTIOE Oujda — 2023/2024*
+
